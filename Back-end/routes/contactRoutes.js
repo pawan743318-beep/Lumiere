@@ -3,7 +3,7 @@ const express = require("express");
 const {
   createContact,
   getContacts,
-} = require("../controllers/contactcontroller");
+} = require("../controllers/contactController");
 
 const {
   protect,
