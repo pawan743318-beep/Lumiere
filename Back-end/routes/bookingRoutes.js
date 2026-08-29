@@ -5,7 +5,7 @@ const {
   getMyBookings,
   getAllBookings,
   updateBookingStatus,
-} = require("../controllers/bookingcontroller");
+} = require("../controllers/bookingController");
 
 const {
   protect,
