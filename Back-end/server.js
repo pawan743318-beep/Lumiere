@@ -7,6 +7,19 @@ const connectDB = require("./config/db");
 
 const app = express();
 
+const fs = require("fs");
+
+console.log("Uploads path:", path.join(__dirname, "uploads"));
+
+try {
+  console.log(
+    "Uploads files:",
+    fs.readdirSync(path.join(__dirname, "uploads"))
+  );
+} catch (error) {
+  console.log("Uploads folder error:", error.message);
+}
+
 // ==============================
 // Middleware
 // ==============================
