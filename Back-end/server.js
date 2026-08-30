@@ -13,7 +13,10 @@ const app = express();
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://lumiere-frontend-sqgx.onrender.com",
+    ],
     credentials: true,
   })
 );
@@ -78,7 +81,7 @@ const startServer = async () => {
 
     app.listen(PORT, () => {
       console.log(
-        `Backend running on http://localhost:${PORT}`
+        `Backend running on port ${PORT}`
       );
     });
   } catch (error) {
