@@ -92,7 +92,7 @@ export default function RoomDetails() {
       ? images.map((image) =>
           image.startsWith("http")
             ? image
-            : `http://localhost:5000${image}`
+            : `https://lumiere-backend-f2nd.onrender.com${image}`
         )
       : [FALLBACK_IMAGE];
 

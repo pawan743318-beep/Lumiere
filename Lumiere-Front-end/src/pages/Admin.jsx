@@ -677,7 +677,7 @@ export default function Admin() {
                                 "http"
                               )
                                 ? roomImage
-                                : `http://localhost:5000${roomImage}`
+                                : `https://lumiere-backend-f2nd.onrender.com${roomImage}`
                             }
                             alt={room.name}
                           />

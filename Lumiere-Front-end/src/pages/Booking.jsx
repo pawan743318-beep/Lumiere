@@ -250,7 +250,7 @@ export default function Booking() {
     images.length > 0
       ? images[0].startsWith("http")
         ? images[0]
-        : `http://localhost:5000${images[0]}`
+        : `https://lumiere-backend-f2nd.onrender.com${images[0]}`
       : FALLBACK_IMAGE;
 
   // --------------------------------------------------

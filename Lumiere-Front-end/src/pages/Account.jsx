@@ -305,7 +305,7 @@ export default function Account() {
                           "http"
                         )
                         ? roomImage
-                        : `http://localhost:5000${roomImage}`
+                        : `https://lumiere-backend-f2nd.onrender.com${roomImage}`
                       : "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=85";
 
                   return (

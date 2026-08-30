@@ -5,8 +5,15 @@ const money = (n) =>
   `₹${Number(n).toLocaleString("en-IN")}`;
 
 export default function RoomCard({ room }) {
-  const imageUrl = room.image
-    ? `http://localhost:5000${room.image}`
+  const imagePath =
+    room.images?.length > 0
+      ? room.images[0]
+      : room.image;
+
+  const imageUrl = imagePath
+    ? imagePath.startsWith("http")
+      ? imagePath
+      : `https://lumiere-backend-f2nd.onrender.com${imagePath}`
     : "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=85";
 
   return (

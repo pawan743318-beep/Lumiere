@@ -399,7 +399,7 @@ export default function EditRoom() {
       return image;
     }
 
-    return `http://localhost:5000${image}`;
+    return `https://lumiere-backend-f2nd.onrender.com${image}`;
   };
 
   // ==========================
